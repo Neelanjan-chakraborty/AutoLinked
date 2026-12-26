@@ -1,7 +1,8 @@
+import 'dotenv/config';
 import puppeteer from 'puppeteer';
 
-const username = 'email@gmail.com'; // Replace with your LinkedIn email
-const password = '**********'; // Replace with your LinkedIn password
+const username = process.env.LINKEDIN_USERNAME; // Replace with your LinkedIn email
+const password = process.env.LINKEDIN_PASSWORD; // Replace with your LinkedIn password
 const randomComments = [
   "Great post!",
   "Very insightful!",
